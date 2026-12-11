@@ -50,7 +50,7 @@
 		"error": {
 			"uncaught": "An error occurred while running the command. ${err}",
 			"missingBuildPermission": "You don't have permission to build in this level.",
-			"missingPermission": "You don't have permission to use this command!",
+			"missingPermission": "You don't have permission to use this command.",
 			"drainingVCR": "VCR is busy. Try again later?",
 			"levelLoading": "Level is busy seeking. Try again later?",
 			"controlRequiresVcr": "Level isn't in VCR mode. &a/vcr&r.",
@@ -100,8 +100,8 @@
 		},
 		"finish": {
 			"vcrReminder": "Hold up! Did you mean to use &a/abort&r instead? Exit out of VCR if you intend to submit your game.",
-			"attemptFinishBuildEmpty": "There is nothing in the level. Build the prompt you are given!",
-			"attemptFinishDescriptionEmpty": "You currently have no description for this build. Write something in chat first!"
+			"attemptFinishBuildEmpty": "There is nothing in the level. Build the prompt you are given.",
+			"attemptFinishDescriptionEmpty": "You currently have no description for this build. Write something in chat first."
 		},
 		"license": {
 			"added": "Added license ${licenseName} to ${prompt}.",
@@ -155,7 +155,7 @@
 				"confirmReminder": "Use &a/finish&r to confirm your description for this build.",
 				"centerText": "Describe the build. Enter your description in chat.",
 				"reminder": "Enter your description in chat.",
-				"submitted": "Your description has been submitted!",
+				"submitted": "Your description has been submitted.",
 				"createGame": "Enter a description in chat. It can be mundane or imaginative."
 			},
 			"build": {
