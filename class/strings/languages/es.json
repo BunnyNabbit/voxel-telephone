@@ -174,7 +174,7 @@
 			"build": "${username} terminó un turno de construcción.",
 			"describe": "${username} terminó un giro describir."
 		},
-		"returnedReservedGame": "Returned to this turn because it was reserved for you."
+		"returnedReservedGame": ""
 	},
 	"announcements": {
 		"donation": {
