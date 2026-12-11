@@ -24,7 +24,6 @@
 			}
 		},
 		"status": {
-			"drainedLevelActions": "Cambios drenados. ${bytes} bytes guardados en el registro VHS del nivel.",
 			"playbackFinished": "¡Reproducción terminada! Usa &a/main&r para volver atrás.",
 			"playbackTurnInformation": "${prompt} - Descrito por ${descriptionCreators} y construido por ${buildCreators}"
 		},

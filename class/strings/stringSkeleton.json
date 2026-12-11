@@ -24,7 +24,6 @@
    }
   },
   "status": {
-   "drainedLevelActions": "level.status.drainedLevelActions",
    "playbackFinished": "level.status.playbackFinished",
    "playbackTurnInformation": "level.status.playbackTurnInformation"
   },

@@ -24,7 +24,6 @@
 			}
 		},
 		"status": {
-			"drainedLevelActions": "Changes drained. ${bytes} bytes saved to level's VHS record.",
 			"playbackFinished": "Playback finished! Use &a/main&r to go back.",
 			"playbackTurnInformation": "${prompt} - Described by ${descriptionCreators} and built by ${buildCreators}"
 		},

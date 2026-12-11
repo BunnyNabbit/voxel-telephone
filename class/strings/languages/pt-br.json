@@ -24,7 +24,6 @@
 			}
 		},
 		"status": {
-			"drainedLevelActions": "Alterações descartadas. ${bytes} bytes salvos no registro VHS do nível.",
 			"playbackFinished": "Reprodução finalizada! Use /main para voltar.",
 			"playbackTurnInformation": "${prompt} - Descrito por ${descriptionCreators} e construído por ${buildCreators}"
 		},
