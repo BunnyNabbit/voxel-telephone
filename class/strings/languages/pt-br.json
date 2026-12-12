@@ -157,24 +157,8 @@
 				"reminder": "Digite sua descrição no chat.",
 				"submitted": "Sua descrição foi enviada!",
 				"createGame": "Digite uma descrição no chat. Pode ser mundana ou imaginativa."
-			},
-			"build": {
-				"finishReminder": "Once you are finished building, use &a/finish&r.",
-				"buildTheFollowing": "Build the following: ${prompt}"
 			}
-		},
-		"outOfGames": {
-			"inspirationFeedUrl": "Not inspired? ${pickedFeed}"
-		},
-		"gameModes": {
-			"casual": "Mode: Casual"
-		},
-		"finish": {
-			"game": "${username} finished a game! Check out the game that started as &a\"${firstDescription}\"&r and ended with &a\"${lastDescription}\"&r In the view gallery.",
-			"build": "${username} finished a build turn.",
-			"describe": "${username} finished a describe turn."
-		},
-		"returnedReservedGame": "Returned to this turn because it was reserved for you."
+		}
 	},
 	"announcements": {
 		"donation": {
